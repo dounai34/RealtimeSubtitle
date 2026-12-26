@@ -1,0 +1,9 @@
+PySide6>=6.6
+faster-whisper>=1.1
+pyaudiowpatch>=0.2.12
+soundcard>=0.4
+numpy>=1.26
+pydantic>=2.5
+requests>=2.31
+argostranslate>=1.9
+opencc-python-reimplemented>=0.1.7

@@ -1,0 +1,65 @@
+{
+  "audio": {
+    "backend": "auto",
+    "device_id": null,
+    "chunk_ms": 100,
+    "vad_enabled": true,
+    "vad_threshold": 0.5,
+    "vad_silence_ms": 900,
+    "vad_min_speech_ms": 450,
+    "max_segment_seconds": 8.0,
+    "fallback_chunk_seconds": 1.2
+  },
+  "asr": {
+    "model": "small",
+    "device": "auto",
+    "compute_type": "auto",
+    "language": "auto",
+    "beam_size": 1,
+    "condition_on_previous_text": false,
+    "initial_prompt": "",
+    "download_root": null
+  },
+  "translate": {
+    "engine": "argos",
+    "target_language": "zh",
+    "segment_chars": 300,
+    "deepl": {
+      "api_key": ""
+    },
+    "openai": {
+      "api_key": "",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini"
+    },
+    "baidu": {
+      "app_id": "",
+      "app_key": ""
+    }
+  },
+  "ui": {
+    "overlay": {
+      "font_family": "Microsoft YaHei",
+      "font_size": 24,
+      "font_bold": true,
+      "text_color": "#FFFFFF",
+      "outline_color": "#000000",
+      "outline_width": 2.0,
+      "background_alpha": 120,
+      "max_lines": 2,
+      "min_display_seconds": 3.0,
+      "display_seconds": 6.0,
+      "max_width_ratio": 0.45,
+      "mode": "bilingual",
+      "locked": false,
+      "x": null,
+      "y": null
+    },
+    "hotkeys": {
+      "toggle_run": "ctrl+alt+t",
+      "toggle_overlay": "ctrl+alt+h",
+      "toggle_lock": "ctrl+alt+l"
+    },
+    "log_lines": 500
+  }
+}
